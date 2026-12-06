@@ -272,20 +272,6 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
   color: var(--on-accent);
 }
 
-/* An unfinished item, marked rather than faked. */
-.btn--todo {
-  border-style: dashed;
-  color: var(--faint);
-  font: 400 13px/1 var(--mono);
-  cursor: default;
-}
-
-.todo {
-  font: 400 11px/1 var(--mono);
-  letter-spacing: 0.06em;
-  color: var(--faint);
-}
-
 /* --- Hero ----------------------------------------------------------------- */
 
 .hero {
